@@ -29,9 +29,9 @@
 ### Frida 서버 실행
 
 * 파일 저장 확인
-> nox_adb shell
-> cd /data/local/tmp
-> ls -al
+> nox_adb shell  
+> cd /data/local/tmp  
+> ls -al  
 
 * 파일 권한 설정
 > chmod 777 frida-server ~ 
