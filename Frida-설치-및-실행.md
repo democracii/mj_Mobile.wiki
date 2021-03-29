@@ -21,13 +21,7 @@
 * 다운로드 후 압축풀기
 
 * 에뮬레이터에 저장
-> nox_adb push {C:\Frida-server 저장 경로} /data/local/tmp
-
-
-
-
-
-
+> nox_adb push {C:\Frida-server 저장 경로} /data/local/tmp  
 
 
 ***
