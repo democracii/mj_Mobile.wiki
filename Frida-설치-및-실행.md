@@ -5,7 +5,7 @@
 ### Frida 설치
 > pip install frida-tools
 
-- version 확인
+- version 확인   
 //에뮬레이터에 동일한 frida 서버 버전 업로드 해야 하므로 필요
 > frida --version
 
